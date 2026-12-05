@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmprendePedido | Clientes</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/data-demo.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/clientes.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <h1>EmprendePedido</h1>
+        <nav aria-label="Navegación principal">
+            <a href="pedidos.html">Pedidos</a><a href="clientes.html" aria-current="page">Clientes</a>
+            <a href="categorias.html">Categorías</a><a href="productos.html">Productos</a><a href="index.html">Salir</a>
+        </nav>
+    </header>
+    <main class="dashboard-container">
+        <section class="page-heading"><div><h2>Gestión de clientes</h2><p>Consulta y administra los datos de demostración de tus clientes.</p></div><button id="newRecord" type="button" class="btn-primary">+ Nuevo cliente</button></section>
+        <p class="demo-notice">Modo demostración: los cambios se guardan solo en este navegador. Usa datos ficticios; no ingreses información personal real. Esto no es una conexión con Supabase.</p>
+        <div id="noticeRegion" class="notice-region" aria-live="polite"></div>
+        <section class="catalog-toolbar"><div class="form-group"><label for="searchRecords">Buscar cliente</label><input id="searchRecords" type="search" placeholder="Nombre, teléfono o correo" autocomplete="off"></div></section>
+        <section class="catalog-section"><h3>Listado de clientes</h3><div class="table-container"><table class="catalog-table"><thead><tr><th>Nombre</th><th>Teléfono</th><th>Correo</th><th>Dirección de entrega</th><th>Acciones</th></tr></thead><tbody id="recordsTable"></tbody></table></div></section>
+    </main>
+    <footer class="main-footer"><p>EmprendePedido - Datos locales de demostración.</p></footer>
+</body>
+</html>

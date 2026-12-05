@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmprendePedido | Nuevo pedido</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/data-demo.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/crear-pedido.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <h1>EmprendePedido</h1>
+        <nav aria-label="Navegación principal">
+            <a href="pedidos.html" aria-current="page">Pedidos</a><a href="clientes.html">Clientes</a>
+            <a href="categorias.html">Categorías</a><a href="productos.html">Productos</a><a href="index.html">Salir</a>
+        </nav>
+    </header>
+    <main class="dashboard-container order-form-page">
+        <section class="page-heading">
+            <div><h2>Registrar pedido</h2><p>Completa los datos y agrega uno o más productos.</p></div>
+        </section>
+        <p class="demo-notice">Modo demostración: el pedido se guardará en localStorage de este navegador. Utiliza únicamente datos ficticios; no es una conexión con Supabase.</p>
+        <div id="noticeRegion" class="notice-region" aria-live="polite"></div>
+        <form id="orderForm" novalidate>
+            <section class="order-form-section" aria-labelledby="orderInfoTitle">
+                <h3 id="orderInfoTitle">Datos del pedido</h3>
+                <div class="order-form-grid">
+                    <div class="form-group">
+                        <label for="customerId">Cliente <span aria-hidden="true">*</span></label>
+                        <select id="customerId" required><option value="">Selecciona un cliente</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="deliveryDate">Fecha y hora de entrega <span aria-hidden="true">*</span></label>
+                        <input id="deliveryDate" type="datetime-local" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="paymentMethod">Método de pago <span aria-hidden="true">*</span></label>
+                        <select id="paymentMethod" required>
+                            <option value="">Selecciona un método</option>
+                            <option value="EFECTIVO">Efectivo</option>
+                            <option value="TRANSFERENCIA">Transferencia</option>
+                            <option value="NEQUI">Nequi</option>
+                            <option value="TARJETA">Tarjeta</option>
+                        </select>
+                    </div>
+                    <p class="order-initial-state">Estado inicial: <strong>Recibido</strong></p>
+                </div>
+            </section>
+
+            <section class="order-form-section" aria-labelledby="orderLinesTitle">
+                <div class="section-heading-row">
+                    <div><h3 id="orderLinesTitle">Productos y personalizaciones</h3><p>El precio unitario se toma del catálogo y no se puede editar aquí.</p></div>
+                    <button id="addOrderLine" class="btn-secondary" type="button">+ Agregar producto</button>
+                </div>
+                <div id="orderLines" class="order-lines"></div>
+            </section>
+
+            <section class="order-summary" aria-live="polite">
+                <h3>Resumen</h3>
+                <p id="orderLineCount">0 detalles</p>
+                <p class="order-total-preview">Total del pedido: <strong id="orderTotal">$0</strong></p>
+            </section>
+
+            <div class="order-form-actions">
+                <a class="btn-secondary cancel-order" href="pedidos.html">Cancelar</a>
+                <button class="btn-primary" type="submit">Guardar pedido</button>
+            </div>
+        </form>
+    </main>
+    <footer class="main-footer"><p>EmprendePedido - Datos locales de demostración.</p></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+# ==========================================
+# EMPRENDEPEDIDO - ARCHIVOS EXCLUIDOS
+# ==========================================
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.bak
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Java y Maven
+**/target/
+**/build/
+**/out/
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE y editores
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+.vscode/
+.nb-gradle/
+
+# NetBeans
+**/nbproject/private/
+**/nbbuild/
+**/nbdist/
+**/dist/
+
+# Archivos de respaldo
+*~
+*.swp
+*.swo
