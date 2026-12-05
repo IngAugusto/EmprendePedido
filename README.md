@@ -1,12 +1,12 @@
-\# EmprendePedido
+# EmprendePedido
 
 
 
-\*\*Sistema de gestión de pedidos para pequeños emprendimientos de repostería artesanal.\*\*
+**Sistema de gestión de pedidos para pequeños emprendimientos de repostería artesanal.**
 
 
 
-\## 1. Descripción del proyecto
+## 1. Descripción del proyecto
 
 
 
@@ -18,7 +18,7 @@ El proyecto busca ofrecer una herramienta que permita administrar clientes, cate
 
 
 
-\## 2. Objetivo general
+## 2. Objetivo general
 
 
 
@@ -26,67 +26,67 @@ Desarrollar una aplicación web que facilite la administración de pedidos y pro
 
 
 
-\## 3. Funcionalidades principales
+## 3. Funcionalidades principales
 
 
 
-\- Gestión de clientes.
+- Gestión de clientes.
 
-\- Administración de categorías.
+- Administración de categorías.
 
-\- Gestión de productos.
+- Gestión de productos.
 
-\- Registro y consulta de pedidos.
+- Registro y consulta de pedidos.
 
-\- Visualización del detalle de los pedidos.
+- Visualización del detalle de los pedidos.
 
-\- Registro de personalizaciones de productos.
+- Registro de personalizaciones de productos.
 
-\- Seguimiento de los estados de los pedidos.
-
-
-
-\## 4. Tecnologías utilizadas
+- Seguimiento de los estados de los pedidos.
 
 
 
-\### Frontend
-
-\- HTML5.
-
-\- CSS3.
-
-\- JavaScript.
+## 4. Tecnologías utilizadas
 
 
 
-\### Backend
+### Frontend
 
-\- Java 21.
+- HTML5.
 
-\- Spring Boot.
+- CSS3.
 
-\- Maven.
-
-
-
-\### Base de datos
-
-\- PostgreSQL.
-
-\- Supabase (plataforma objetivo para la integración).
+- JavaScript.
 
 
 
-\### Control de versiones
+### Backend
 
-\- Git.
+- Java 21.
 
-\- GitHub.
+- Spring Boot.
+
+- Maven.
 
 
 
-\## 5. Estructura del proyecto
+### Base de datos
+
+- PostgreSQL.
+
+- Supabase (plataforma objetivo para la integración).
+
+
+
+### Control de versiones
+
+- Git.
+
+- GitHub.
+
+
+
+## 5. Estructura del proyecto
 
 
 
@@ -134,7 +134,7 @@ EmprendePedido/
 
 
 
-\## 6. Arquitectura y organización
+## 6. Arquitectura y organización
 
 
 
@@ -142,7 +142,7 @@ El proyecto contempla una organización por capas y el patrón Modelo-Vista-Cont
 
 
 
-\## 7. Estado actual del proyecto
+## 7. Estado actual del proyecto
 
 
 
@@ -158,7 +158,7 @@ La integración completa entre el backend y la base de datos se encuentra pendie
 
 
 
-\## 8. Proyecto formativo
+## 8. Proyecto formativo
 
 
 
@@ -166,15 +166,15 @@ Este proyecto se desarrolla como parte del proceso de formación del programa Te
 
 
 
-\## 9. Autor
+## 9. Autor
 
 
 
-\*\*IngAugusto\*\*
+**IngAugusto**
 
 
 
-\## 10. Repositorio
+## 10. Repositorio
 
 
 
