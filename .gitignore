@@ -48,3 +48,9 @@ application-secret.properties
 *~
 *.swp
 *.swo
+
+# Certificados y claves privadas
+*.key
+*.pem
+*.p12
+*.pfx
